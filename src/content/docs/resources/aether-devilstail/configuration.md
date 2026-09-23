@@ -83,7 +83,7 @@ without this line keeps them on.
 Config.Locale = 'en'
 ```
 
-Six languages ship: `en`, `de`, `fr`, `pt`, `es`, `th`. A key missing from the
+Seven languages ship: `en`, `de`, `fr`, `pt`, `es`, `th`, `it`. A key missing from the
 chosen language falls back to English, so a partly translated file never puts a
 raw key in front of a player.
 

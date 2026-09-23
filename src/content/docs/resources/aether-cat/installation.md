@@ -38,7 +38,7 @@ Readable on purpose:
 
 - `config.lua` — every setting.
 - `data/presets.lua` — your own exported presets.
-- `locales/*.lua` — all six language files. Reword any line, or add a language.
+- `locales/*.lua` — all seven language files. Reword any line, or add a language.
 
 Readable because Cfx Asset Escrow does not encrypt the format:
 
