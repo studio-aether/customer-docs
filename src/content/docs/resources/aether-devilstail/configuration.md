@@ -66,6 +66,17 @@ Config.Save = {
 | `applyOnJoin` | restore the stored look when the player joins |
 | `playerChoice` | let each player switch `applyOnJoin` off for themselves |
 
+## Part switches
+
+```lua
+Config.PartSwitches = true
+```
+
+The menu gets an on/off row for each part, so a player can wear only the horns or only the tail. Saving
+the outfit keeps the choice for the next join. Parts with `default = false` stay
+under script control and get no row. `false` removes the rows. A `config.lua`
+without this line keeps them on.
+
 ## Language
 
 ```lua
