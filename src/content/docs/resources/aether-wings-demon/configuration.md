@@ -36,7 +36,7 @@ add_ace group.admin aether_wings_demon.admin allow
 
 ```lua
 Config.Admins = {
-    discord = { '281509113563971584' },
+    discord = { 'YOUR_DISCORD_ID' },
     identifiers = { 'license:abc123...' },
 }
 ```
