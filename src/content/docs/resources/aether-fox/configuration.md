@@ -113,14 +113,14 @@ Config.Tint = {
 ```
 
 `allowed` is either `'all'` or a list of indices, for example `{ 0, 1, 2, 16 }`.
-The menu only offers what is listed, and the server checks every colour a client
-sends against the same list.
+The menu only offers what is listed, and saved looks are checked against the
+same list.
 
 `rows` holds the 32 palette entries with their labels. **The labels have to match
 the palette baked into the model.** Changing a hex value here only renames the
 swatch in the menu; the prop keeps the colour that is in its texture.
 
-The tail tip and the inside of the ears stay cream white in every colour. The
+The inner ear and tail tip stay light on most colours. The
 palette texture carries the fur colour in the first columns of each row and the
 cream in the last, and the model picks the column per vertex. Replacing the
 colours means replacing the texture, which is not part of the delivered files you

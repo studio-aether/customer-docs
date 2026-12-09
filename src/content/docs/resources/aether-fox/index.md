@@ -19,7 +19,7 @@ resource: no prop pack, no animation resource, no shared dependency.
 
 - **Self-contained models** — the YFT props, their ytyp and both animations ship with the resource.
 - **Engine driven motion** — the tail is a fragment with a six joint chain, and each ear sits on its own joint. Both play an animation authored for them, so the script does not touch them per frame and the cost does not grow with the number of wearers around you.
-- **32 colours, cream stays** — the tail tip and the inside of the ears stay cream white in every colour, the row sets the fur around them.
+- **32 colours** — the inner ear and tail tip stay light on most colours, the row sets the fur around them.
 - **Separate tint groups** — `ears` and `tail`, so a silver fox can wear red ears.
 - **Single part switches** — wear only the ears or only the tail, set in the menu and kept with the saved look.
 - **Server-checked colours** — `Config.Tint.allowed` decides what is offered, and the server rejects anything else no matter what a client sends.
