@@ -40,6 +40,14 @@
 	--sl-color-gray-6: #111111;
 }
 
+/* Starlight swaps these two colours in light mode, but the studio background stays dark. */
+@media screen {
+	:root[data-theme='light'] {
+		--sl-color-white: var(--sa-white);
+		--sl-color-black: var(--sa-black);
+	}
+}
+
 /* Sharp, angular edges everywhere — no rounding, no pills. */
 *,
 *::before,
