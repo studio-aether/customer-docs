@@ -50,6 +50,10 @@ down until it rests in its start position.
 
 - A RedM server (`rdr3`) with OneSync.
 
+## Store
+
+[Aether Portal on the Studio Aether store](https://studio-aether.tebex.io/package/7815705)
+
 ## Pages
 
 - [Installation](/customer-docs/resources/aether-portal/installation/)

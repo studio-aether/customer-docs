@@ -57,6 +57,10 @@ Coming from `aether_wings_fae`? See
 - No framework required, VORP and RSG are detected.
 - `oxmysql` only for saving looks.
 
+## Store
+
+[Aether Fae on the Studio Aether store](https://studio-aether.tebex.io/package/7815757)
+
 ## Pages
 
 - [Installation](/customer-docs/resources/aether-fae/installation/)

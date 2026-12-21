@@ -49,6 +49,10 @@ resource: no prop pack, no animation resource, no shared dependency.
 - VORP, RSG or standalone, detected automatically.
 - `oxmysql` only when saving is enabled.
 
+## Store
+
+[Aether Fox on the Studio Aether store](https://studio-aether.tebex.io/package/7868600)
+
 ## Pages
 
 - [Installation](/customer-docs/resources/aether-fox/installation/)

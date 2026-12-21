@@ -15,6 +15,12 @@ are custom, delivered as YDD and YTD on the vanilla skeleton. The pack has no sc
 spawn the peds from your own code, or connect them to `aether_goblins` and get ambush
 points, a spawn menu and combat without writing anything.
 
+## Which pack do I need?
+
+- **I have a spawner.** [Aether Orcs on Tebex](https://studio-aether.tebex.io/package/7746967) supplies the four models. Use the [spawn guide](/customer-docs/resources/aether-orcs/spawning/) to pick the right outfit for each one.
+- **I already have Goblins 1.2.0 or later.** Add Orcs and follow the [ambush setup](/customer-docs/resources/aether-orcs/goblins/). Your existing staff menu can then spawn all four.
+- **I want ambushes without writing a spawner.** [Aether Goblins on Tebex](https://studio-aether.tebex.io/package/7720932) includes the ambush system and three goblin types. Add Orcs only if you want the orcs and ogre too.
+
 ## The peds
 
 | Model | Outfit | Scale | Height | Suggested weapon |

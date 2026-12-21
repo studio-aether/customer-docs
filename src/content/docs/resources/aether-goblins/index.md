@@ -35,7 +35,7 @@ The goblins do not flee, and everyone nearby sees the same goblins.
 | | |
 |---|---|
 | Resource name | `aether_goblins` |
-| Version | 1.1.1 |
+| Optional Orcs integration | Goblins 1.2.0 or later |
 | Game | RedM (`rdr3`) |
 | Framework | none required |
 | Database | none |
@@ -49,7 +49,10 @@ Grimfang and the Shaman have no face animation.
 
 ## Orcs and the ogre
 
-With the separate `aether_orcs` pack, three orcs and an ogre join the goblin types. See [Use with Aether Goblins](/customer-docs/resources/aether-orcs/goblins/).
+Goblins includes all three goblin types and the ambush system. To add three orcs and an ogre,
+use the separate [Aether Orcs pack](https://studio-aether.tebex.io/package/7746967).
+Check your Goblins version in `fxmanifest.lua` first. The [setup guide](/customer-docs/resources/aether-orcs/goblins/)
+includes a three-orc ambush for 1.2.0 and a fixed ogre escort for 1.3.1.
 
 ## Store
 
