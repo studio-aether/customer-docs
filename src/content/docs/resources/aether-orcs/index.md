@@ -65,6 +65,7 @@ ped, he wears orc gear. The ogre is large, and doorways and low interiors do not
 
 ## Pages
 
+- [Installation](/customer-docs/resources/aether-orcs/installation/)
 - [Spawn with your own script](/customer-docs/resources/aether-orcs/spawning/)
 - [Use with Aether Goblins](/customer-docs/resources/aether-orcs/goblins/)
 - [Troubleshooting](/customer-docs/resources/aether-orcs/troubleshooting/)

@@ -66,6 +66,7 @@ includes a three-orc ambush for 1.2.0 and a fixed ogre escort for 1.3.1.
 
 ## Pages
 
+- [Installation](/customer-docs/resources/aether-goblins/installation/)
 - [Configuration](/customer-docs/resources/aether-goblins/configuration/)
 - [Commands and menu](/customer-docs/resources/aether-goblins/commands/)
 - [Developer API](/customer-docs/resources/aether-goblins/developers/)

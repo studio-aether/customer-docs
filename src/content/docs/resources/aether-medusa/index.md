@@ -60,6 +60,7 @@ Players need a fresh connect after the resource is added, streamed assets only l
 
 ## Pages
 
+- [Installation](/customer-docs/resources/aether-medusa/installation/)
 - [Configuration](/customer-docs/resources/aether-medusa/configuration/)
 - [Commands and menu](/customer-docs/resources/aether-medusa/commands/)
 - [Developer API](/customer-docs/resources/aether-medusa/developers/)
