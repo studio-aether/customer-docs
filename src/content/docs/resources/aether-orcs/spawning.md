@@ -44,7 +44,7 @@ end, false)
 ```
 
 Type `orc` in the console, without a slash. The ogre works the same way:
-`spawnOrc('aether_ogre_grimhide', 3, 1.3627, ...)`.
+`spawnOrc('aether_ogre_grimhide', 3, 1.25, ...)`.
 
 ## Size on other clients
 

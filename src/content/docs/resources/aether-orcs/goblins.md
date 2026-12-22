@@ -22,7 +22,7 @@ brace:
     { id = 'orc_grimfang', label = 'Grimfang', model = 'aether_orc_grimfang', outfit = 0, weapon = 'machete', scale = 1.0, health = 600 },
     { id = 'orc_ironhide', label = 'Ironhide', model = 'aether_orc_ironhide', outfit = 1, weapon = 'hatchet', scale = 1.04, health = 700 },
     { id = 'orc_ironjaw', label = 'Ironjaw', model = 'aether_orc_ironjaw', outfit = 2, weapon = 'cleaver', scale = 1.02, health = 650 },
-    { id = 'ogre_grimhide', label = 'Grimhide', model = 'aether_ogre_grimhide', outfit = 3, weapon = 'fists', scale = 1.3627, health = 1500 },
+    { id = 'ogre_grimhide', label = 'Grimhide', model = 'aether_ogre_grimhide', outfit = 3, weapon = 'fists', scale = 1.25, health = 1500 },
 ```
 
 Add these entries to `Config.Weapons`, before its closing brace:
@@ -35,6 +35,8 @@ Add these entries to `Config.Weapons`, before its closing brace:
 
 Make sure both resources are set to start. Choose an ambush point below if you want one.
 After the first install, restart the whole server once. Ped metadata does not load on a resource restart.
+
+Updating from 1.1.0 or older: change `scale` of `ogre_grimhide` from `1.3627` to `1.25`.
 
 ## Spawn
 
