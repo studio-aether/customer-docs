@@ -19,7 +19,7 @@ Add these entries to `Config.Goblins` in the `aether_goblins` config, before its
 brace:
 
 ```lua
-    { id = 'orc_grimfang', label = 'Grimfang', model = 'aether_orc_grimfang', outfit = 0, weapon = 'machete', scale = 1.0, health = 600 },
+    { id = 'orc_grimfang', label = 'Orc Grimfang', model = 'aether_orc_grimfang', outfit = 0, weapon = 'machete', scale = 1.0, health = 600 },
     { id = 'orc_ironhide', label = 'Ironhide', model = 'aether_orc_ironhide', outfit = 1, weapon = 'hatchet', scale = 1.04, health = 700 },
     { id = 'orc_ironjaw', label = 'Ironjaw', model = 'aether_orc_ironjaw', outfit = 2, weapon = 'cleaver', scale = 1.02, health = 650 },
     { id = 'ogre_grimhide', label = 'Grimhide', model = 'aether_ogre_grimhide', outfit = 3, weapon = 'fists', scale = 1.25, health = 1500 },
